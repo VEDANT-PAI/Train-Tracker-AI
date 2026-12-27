@@ -1,0 +1,31 @@
+[project]
+name = "train-tracker-ai"
+version = "2.0.0"
+description = "AI-powered railway object tracking (Ultralytics YOLO26) and live Indian Railways schedule desktop app"
+readme = "README.md"
+requires-python = ">=3.10"
+dependencies = [
+    "ultralytics>=8.4.0",
+    "opencv-python>=4.11.0",
+    "pillow>=11.0.0",
+    "requests>=2.32.0",
+    "python-dotenv>=1.0.1",
+]
+
+[project.optional-dependencies]
+dev = [
+    "pytest>=9.0.0",
+    "ruff>=0.15.0",
+]
+
+[tool.pytest.ini_options]
+pythonpath = ["."]
+testpaths = ["tests"]
+addopts = "-v"
+
+[tool.ruff]
+line-length = 100
+target-version = "py312"
+
+[tool.ruff.lint]
+select = ["E", "F", "I", "W", "UP", "B"]
