@@ -20,12 +20,13 @@ wheels/
 .installed.cfg
 *.egg
 
-# Virtual Environment
+# Virtual Environments
+.venv/
 venv/
 env/
 ENV/
 
-# IDE
+# IDE & Editors
 .idea/
 .vscode/
 *.swp
@@ -34,8 +35,17 @@ ENV/
 # Environment variables
 .env
 
-# Logs
+# Logs & outputs
 *.log
+outputs/
+runs/
 
-# Local development settings
+# Downloaded model weights (auto-fetched by Ultralytics)
+*.pt
+
+# Testing & linting caches
+.pytest_cache/
+.ruff_cache/
+
+# OS files
 .DS_Store

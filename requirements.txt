@@ -1,3 +1,6 @@
-# Core dependencies
-python-dotenv>=0.19.0
-requests>=2.26.0
+# Core runtime dependencies
+ultralytics>=8.4.0
+opencv-python>=4.11.0
+pillow>=11.0.0
+requests>=2.32.0
+python-dotenv>=1.0.1
